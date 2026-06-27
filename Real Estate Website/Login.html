@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>InfoDaSec</title>
+</head>
+
+<body>
+   <div class="bg"> 
+   <form id="Login">
+    <h2 class="heading">Login to continue</h2>
+    <div>
+        <label>Email</label>
+        <input id="loginemail" type="email" placeholder="your email">
+    </div>
+    <div>
+        <label class=>password</label>
+        <input id="loginpswd" type="password" placeholder="your password">
+        <h3 class="error" id="error"></h3>
+        <ul class="Menu">
+            <li>
+                <button type="button" id="loginButton" class="button">Login</button>
+            </li>
+        </ul>
+        <div class="box"></div>
+        <h4><a href="Register.html" class="button" id="Register">register here</a></h4>
+    </div>
+</form>
+<form id="registration">
+    <h2 class="heading">Registration</h2>
+    <div>
+        <Label>Name</Label>
+        <input id="rname" type="text" placeholder="your name">
+    </div>
+    <div>
+        <label>Email</label>
+        <input id="email" type="email" placeholder="your email">
+    </div>
+    <div>
+        <label>Password</label>
+        <input id="rpswd" type="password" placeholder="your password">
+    </div>
+    <div>
+        <label>Confirm password</label>
+        <input id="rcpswd" type="password" placeholder="your password again">
+        
+    </div>
+    <h3 class="error"></h3>
+    <a id="Register" class="button" href="Register.html">Register</a>
+</form>
+
+</div>
+<script src="auth.js"></script>
+<script>
+    document.getElementById('loginButton').addEventListener('click', function () {
+        const email = document.getElementById('loginemail').value;
+        const password = document.getElementById('loginpswd').value;
+        const errorEl = document.getElementById('error');
+
+        errorEl.textContent = '';
+        const result = loginUser(email, password);
+
+        if (result.error) {
+            errorEl.textContent = result.error;
+            return;
+        }
+
+        window.location.href = 'profile.html';
+    });
+</script>
+</body>
+</html>

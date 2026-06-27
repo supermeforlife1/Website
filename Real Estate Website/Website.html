@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="Logo">
+            <img src="/InfoDaSpec.png" alt="Logo">
+        </div>
+        <nav>
+            <ul class="Menu">
+                <li><a class="words" href="Website.html">Services</a></li>
+                <li><a class="words" href="About.html">About us</a></li>
+                <li><a class="words" href="Reviews.html">Reviews</a></li>
+                <li><a class="words" href="profile.html">My Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="profileSection" style="padding: 20px; text-align: center;
+        margin-top: 10px; border: 2px solid #00ffff; border-radius: 30px; width: 85%; max-width: 900px; margin-left: auto; margin-right: auto; background: rgba(10, 14, 39, 0.9); box-shadow: 0 0 25px rgba(0, 255, 255, 0.25);">
+        <h2 class="heading">Loading profile...</h2>
+    </section>
+        <h2>Our Services</h2>
+        <div class="massive">
+            <div class="HR reveal">
+                <div id="backdrop1" class="reveal">
+                    <img class="call" src="/Adobe Express - file (79).png">
+                    <p class="twot">24/7 Support Calls Avaliable</p>
+                </div>
+            </div>
+            <div class="HR reveal">
+                <div id="backdrop2" class="reveal">
+                    <img class="call" src="/129817.png">
+                    <p class="twot">We dont offer one-size-fits-all solutions. Every client is
+unique, and we tailor our services to meet your specific needs and
+challenges.</p>
+                </div>
+            </div>
+            <div class="HR reveal">
+                <div id="backdrop1" class="reveal">
+                    <img class="call" src="/Adobe Express - file (79).png">
+                    <p class="twot">24/7 Support Calls Avaliable</p>
+                </div>
+            </div>
+            <div class="HR reveal">
+                <div id="backdrop1" class="reveal">
+                    <img class="call" src="/Adobe Express - file (79).png">
+                    <p class="twot">24/7 Support Calls Avaliable</p>
+                </div>
+            </div>
+            <div class="HR reveal">
+                <div id="backdrop1" class="reveal">
+                    <img class="call" src="/Adobe Express - file (79).png">
+                    <p class="twot">24/7 Support Calls Avaliable</p>
+                </div>
+            </div>
+            <div class="HR reveal">
+                <div id="backdrop1" class="reveal">
+                    <img class="call" src="/Adobe Express - file (79).png">
+                    <p class="twot">24/7 Support Calls Avaliable</p>
+                </div>
+            </div>            
+        </div>
+        </div>
+
+    <script src="auth.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        protectPage('Login.html');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                } else {
+                    entry.target.classList.remove('is-visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        const user = getCurrentUser();
+        if (user) {
+            const profileSection = document.getElementById('profileSection');
+            profileSection.innerHTML = `
+                <h2 class="heading">Welcome back, ${user.name}!</h2>
+                <p style="color: #00ffff; font-size: 18px; margin: 8px 0;">Logged in as ${user.email}</p>
+                <button id="logoutButton" class="button">Logout</button>
+            `;
+            document.getElementById('logoutButton').addEventListener('click', function () {
+                clearCurrentUser();
+                window.location.href = 'index.html';
+            });
+        }
+    });
+    </script>
+
+    </body>
+    </html>

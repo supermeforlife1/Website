@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Profile</title>
+</head>
+<body>
+    <header>
+        <div class="Logo">
+            <img src="/InfoDaSpec.png" alt="Logo">
+        </div>
+        <nav>
+            <ul class="Menu">
+                <li><a class="words" href="Website.html">Services</a></li>
+                <li><a class="words" href="About.html">About us</a></li>
+                <li><a class="words" href="Reviews.html">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main style="padding: 30px; max-width: 980px; margin: 0 auto; text-align: center; color: #00ffff;">
+        <section class="profile-card" style="background: rgba(10, 14, 39, 0.9); padding: 30px; border: 2px solid #00ffff; border-radius: 30px; box-shadow: 0 0 25px rgba(0, 255, 255, 0.2); margin-top: 40px;">
+            <h1 class="heading">Your Account Profile</h1>
+            <div id="profileDetails" style="margin-top: 20px; text-align: left; display: inline-block; min-width: 280px; max-width: 700px;">
+                <p>Loading your profile…</p>
+            </div>
+            <button id="logoutButton" class="button" style="margin-top: 20px;">Logout</button>
+        </section>
+        <section style="margin-top: 40px; background: rgba(0, 255, 255, 0.05); border: 1px solid rgba(0, 255, 255, 0.2); border-radius: 25px; padding: 24px; text-align: left;">
+            <h2 style="color: #ff00ff;">Member Information</h2>
+            <p>This profile page shows the account you used to log in. It is based on the credentials stored in your browser local storage.</p>
+            <ul style="list-style: none; padding-left: 0;">
+                <li><strong>Name:</strong> <span id="nameField">—</span></li>
+                <li><strong>Email:</strong> <span id="emailField">—</span></li>
+                <li><strong>Account Type:</strong> <span>Standard User</span></li>
+            </ul>
+            <p>Use the navigation above to visit Services or Reviews after signing in.</p>
+        </section>
+    </main>
+    <script src="auth.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            protectPage('Login.html');
+            const user = getCurrentUser();
+            if (!user) return;
+
+            document.getElementById('profileDetails').innerHTML = `
+                <p style="font-size: 18px; color: #00ffff;">Welcome back, <strong>${user.name}</strong>!</p>
+                <p style="color: #00ffff;">You are logged in with <strong>${user.email}</strong>.</p>
+                <p style="color: #00ffff;">This page displays your saved profile information. You can log out below when you are finished.</p>
+            `;
+            document.getElementById('nameField').textContent = user.name;
+            document.getElementById('emailField').textContent = user.email;
+
+            document.getElementById('logoutButton').addEventListener('click', function () {
+                clearCurrentUser();
+                window.location.href = 'index.html';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,786 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+.bgg{
+    background: #141414;
+}
+body{
+    background: linear-gradient(135deg, #0a0e27 0%, #1a0e2e 50%, #16213e 100%);
+    background-attachment: fixed;
+    background-size: cover;
+    color: #00ffff;
+    overflow-x: hidden;
+}
+
+*{
+    margin:0;
+    padding:0;
+    font-family: 'Courier New', monospace;
+}
+#Login{
+    display:block;
+    
+}
+#registration{
+    display:none;
+}
+
+header {
+    background: rgba(10, 14, 39, 0.9);
+    border-bottom: 2px solid #00ffff;
+    
+    padding: 20px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+header a,
+header h1,
+header h2,
+header h3,
+header h4,
+header h5,
+header h6,
+header li a,
+header .words {
+    font-family: 'Orbitron', sans-serif;
+}
+
+.Logo {
+    margin-bottom: 20px;
+}
+
+.Logo img {
+    filter: drop-shadow(0 0 10px #00ffff) drop-shadow(0 0 20px #ff00ff);
+    max-width: 200px;
+}
+
+.Menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    
+}
+
+.Menu li {
+    position: relative;
+}
+
+.words {
+    color: #00ffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px #00ffff;
+    letter-spacing: 2px;
+    padding: 10px 15px;
+    border: 2px solid transparent;
+    font-family: 'Orbitron', 'Courier New', monospace;
+}
+
+.words:hover {
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #00ffff;
+    border: 2px solid #ff00ff;
+    box-shadow: 0 0 15px #ff00ff, inset 0 0 15px rgba(255, 0, 255, 0.2);
+    transform: scale(1.05);
+    border-radius:20px;
+}
+form{
+    text-align:center;
+    background: rgba(26, 10, 46, 0.8);
+    width:30%;
+    margin: left 35%;
+    margin-top:2%;
+    padding:20px;
+    box-shadow: 0 0 20px #ff00ff, inset 0 0 15px rgba(255, 0, 255, 0.1), 0 0 30px #00ffff;
+    margin-top: 15%;
+    margin-left:35%;
+    margin-right:60%;
+    border: 2px solid #00ffff;
+    border-radius:40px;
+}
+label{
+    display:block;
+    text-align:left;
+    margin-left: 10%;
+    font-size:20px;
+    font-weight:600;
+    color: #00ffff;
+    text-shadow: 0 0 5px #00ffff;
+}
+div{
+    margin:20px;
+}
+.heading{
+    font-size:30px;
+    padding:10px;
+    color: #ff00ff;
+    border-bottom:5px solid #00ffff;
+    padding-bottom:4px;
+    text-shadow: 0 0 10px #ff00ff;
+}
+input{
+    width:60%;
+    height:30px;
+    background-color: rgba(0, 255, 255, 0.1);
+    margin-top:5px;
+    margin-bottom:10px;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+    text-shadow: 0 0 5px #00ffff;
+    box-shadow: inset 0 0 10px rgba(0, 255, 255, 0.2), 0 0 10px #00ffff;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    background-color: rgba(255, 0, 255, 0.15);
+    border: 2px solid #ff00ff;
+    box-shadow: inset 0 0 15px rgba(255, 0, 255, 0.3), 0 0 20px #ff00ff;
+    color: #ff00ff;
+    outline: none;
+}
+button{
+    width:120px;
+    height:35px;
+    padding:0 10px;
+    line-height:35px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    color: #ff0000;
+    margin-top:10px;
+    margin-bottom:10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    margin-left:10px;
+}
+
+button:hover {
+    box-shadow: 0 0 20px #00ffff, 0 0 30px #ff00ff, inset 0 0 15px rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+.button,
+.button:link,
+.button:visited {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 140px;
+    height: 35px;
+    line-height: 35px;
+    padding: 0 12px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #00ffff 0%, #ff00ff 100%);
+    color: #0a0e27;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 15px #00ffff, 0 0 25px #ff00ff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    text-decoration: none;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.button:hover,
+.button:active {
+    transform: scale(1.05);
+    text-decoration: none;
+}
+
+#Register,
+#Register:link,
+#Register:visited {
+    width: 120px;
+    height: 35px;
+    line-height: 35px;
+    padding: 0 8px;
+    font-weight: bold;
+    color: #ff00f2;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    text-decoration: none;
+    text-align: center;
+    margin-left:4px;
+}
+
+#Register:hover,
+#Register:active {
+    transform: scale(1.05);
+    text-decoration: none;
+}
+
+#Loginbutton {
+    display: inline-flex;
+    width: 120px;
+    height: 35px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #00ffff 0%, #ff00ff 100%);
+    color: #0a0e27;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 15px #00ffff, 0 0 25px #ff00ff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    text-decoration: none;
+    text-align: center;
+    line-height: 35px;
+    border-radius:20px;
+}
+
+
+
+#Loginbutton:hover {
+    box-shadow: 0 0 20px #00ffff, 0 0 30px #ff00ff, inset 0 0 15px rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+h4{
+    color: #00ffff;
+    cursor:grab;
+    text-shadow: 0 0 10px #00ffff;
+    
+}
+.error{
+    color: #ff0066;
+    font-size:15px;
+    text-shadow: 0 0 5px #ff0066;
+}
+span{
+    text-decoration:underline;
+    color: #ff00ff;
+    margin-left:10px;
+}
+.text{
+    font-size:30px;
+    margin:0px;
+    text-align:center;
+    padding:0px;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+}
+input span{
+    padding:0px;
+    margin:-50;
+}
+
+/* Cyber Service Cards */
+.massive {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    padding: 40px;
+    justify-content: flex-start;
+}
+
+/* About page boxes */
+.about-cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding: 20px 40px;
+}
+
+.about-box {
+    background: rgba(10,14,39,0.85);
+    border: 0.5px solid orange;
+    border-radius: 10px;
+    padding: 18px;
+    width: 320px;
+    color: #00ffff;
+    text-align: left;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.about-box:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 30px rgb(63, 63, 63), 0 0 15px orange;
+}
+
+.about-box h3{
+    margin-top:0;
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+.about-more{
+    padding: 20px 40px;
+    color: #00ffff;
+}
+
+/* Why Choose section */
+.why-list{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+    margin-bottom:16px;
+}
+
+
+.why-choose{
+    background: rgba(18,8,40,0.9);
+    border: 2px solid #8a2be2;
+    padding: 22px;
+    border-radius: 10px;
+    color: #e3d4ff;
+    max-width: 760px;
+    box-shadow: 0 0 25px rgba(138,43,226,0.12), inset 0 0 10px rgba(138,43,226,0.03);
+}
+
+.why-choose h4{
+    color: #8a2be2;
+    font-size: 26px;
+    margin: 0 0 8px 0;
+    text-shadow: 0 0 12px rgba(138,43,226,0.6);
+}
+
+.why-choose p{
+    margin:0;
+    color: #cfefff;
+}
+
+/* Futuristic About title */
+#about{
+    font-family: 'Orbitron', 'Courier New', monospace;
+    font-weight:700;
+    font-size: clamp(36px, 6vw, 72px);
+    color: #8a2be2;
+    letter-spacing: 2px;
+    text-shadow: 0 0 12px rgba(138,43,226,0.7), 0 0 28px rgba(0,255,255,0.08);
+    margin: 18px 0 10px 40px;
+}
+
+.homesales {
+    flex: 0 1 auto;
+    min-width: 250px;
+    max-width: 280px;
+}
+
+.HR {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 280px;
+    min-height: 250px;
+    background: rgba(10, 14, 39, 0.8);
+    border: 1px solid #00ffff;
+    border-radius: 10px;
+    padding: 15px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+    flex-direction: column;
+    text-align: center;
+}
+
+.HR::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.HR:hover {
+    border-color: #ff00ff;
+    box-shadow: 0 0 30px #ff00ff, inset 0 0 20px rgba(255, 0, 255, 0.2), 0 0 40px #00ffff;
+    transform: translateY(-10px);
+}
+
+.HR:hover::before {
+    left: 100%;
+}
+
+#backdrop1,
+#backdrop2 {
+    width: 100%;
+    height: 100%;
+}
+
+.call {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    filter: drop-shadow(0 0 10px #00ffff) brightness(1.1);
+    margin-bottom: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    flex-shrink: 0;
+}
+
+.twot {
+    color: #00ffff;
+    font-size: 16px;
+    text-shadow: 0 0 10px #00ffff;
+    line-height: 1.6;
+    font-weight: bold;
+    margin: 0;
+    padding: 0 10px;
+    text-align:center;
+    margin-right:30px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    font-family:monospace;
+
+}
+header{
+    background-color:#0A1A2F;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px 40px;
+
+}
+.Menu{
+    display:flex;
+    align-items:end;
+    justify-content:center;
+}
+
+/* Scroll reveal animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(24px) scale(0.99);
+    transition: opacity 600ms cubic-bezier(.2,.9,.2,1), transform 600ms cubic-bezier(.2,.9,.2,1);
+    will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Slight variation for backdrops for a subtle zoom-in */
+#backdrop1.reveal, #backdrop2.reveal {
+    transform: translateY(12px) scale(0.98);
+}
+
+#backdrop1.reveal.is-visible, #backdrop2.reveal.is-visible {
+    transform: translateY(0) scale(1);
+}
+
+/* Add a glow when the HR card becomes visible */
+.HR.reveal.is-visible {
+    transform: translateY(-6px);
+}
+
+.Menu ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:25px;
+    padding: 30px;
+}
+
+/* Ensure `.words` nav links match Website.html sizing and padding */
+.Menu .words {
+    font-size: 18px;
+    padding: 10px 15px;
+    color: #00ffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.background{
+    background-image:url("/Screenshot\ 2025-01-09\ 183001.png");
+    background-size:cover;
+}
+.bg{
+background-image:url("s");
+background-size:cover;
+padding-bottom:40%;
+padding-top:5%;
+margin:0;
+margin-bottom:0;
+}
+ul li a{
+    text-decoration:none;
+    color:black;
+    font-size:25px;
+    padding:30px;
+}
+.words{
+    color:white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.house-iamge1 img{
+    width:400px;
+    height:400px;
+    transition: 0.4s ease-in-out;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.Animal-Images img:hover{
+    transform: scale(1.2);
+    opacity: 0.8;
+
+}
+.h3{
+    display:flex;
+    justify-content:center;
+}
+.h3{
+    font-size: 30px;
+    display: inline-block;
+    padding:3px;
+    letter-spacing: 5px;
+    margin-top: 30px;
+   }
+.Right img{
+    width:500px;
+    height:500px;
+    padding:0px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    margin:20px;
+}
+.Left h1{ 
+    padding: 50px;
+}
+.Left p{
+    font-size: 20px;
+    display: inline-block;
+    padding:3px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h2{
+    font-size:50px;
+    justify-content:center;
+    align-items:center;
+    display:flex;
+    height:150px;
+    font-family: 'Orbitron', 'Courier New', monospace;
+    font-weight:700;
+    font-size: clamp(36px, 6vw, 72px);
+    color: #8a2be2;
+    letter-spacing: 2px;
+    text-shadow: 0 0 12px rgba(138,43,226,0.7), 0 0 28px rgba(0,255,255,0.08);
+    margin: 18px 0 10px 40px;
+}
+.Homesfor img{
+    width:300px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    transition:0.4s ease-in-out;
+    margin-bottom:20px;
+}
+.Homesfor p{
+    display:flex;
+    padding-bottom:5px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.Homesfor img:hover{
+    transform: scale(1.2);
+}
+.Homesfor img{
+    display:flex;
+}
+.homesales{
+    display:flex;
+}
+.Homesfor button{
+    width:200px;
+    align-items:center;
+    justify-content:center;
+    display:flex;
+    transition:0.4s ease-in-out;
+    margin-left:50px;
+    font-weight:bold;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    background-color:white;
+    border-radius:50px;
+}
+.Homesfor button:hover{
+    background-color:#ADD8E6;
+    font-weight:bold;
+    transform: scale(1.2);
+    transition:0.4s ease-in-out;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    border-radius:50px;
+}
+.homesales{
+    display: grid;
+    /*rows and columns*/
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content:center;
+    gap: 80px;
+}
+h1{
+    display:flex;
+    justify-content:center;
+    font-size:100px;
+}
+.Logo img{
+    width:120px;
+    border-radius:10px;
+    margin:0;
+    padding:0;
+    align-items:center;
+    justify-content:center;
+    display:flex;
+}
+nav{
+    justify-content:center;
+    align-items:center
+    
+}
+.PFP{
+    width: 45px;
+    border-radius: 50px;
+}
+.rates{
+    width:85px;
+}
+.review{
+    padding: 30px;
+    font-size:larger;
+
+}
+.h3{
+    display:flex;
+    justify-content:center;
+}
+.h3{
+    font-size: 30px;
+    display: inline-block;
+    padding:3px;
+    letter-spacing: 0px;
+    margin-top: 30px;
+   }
+.division{
+    padding: 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 1px solid #ff00ff;
+    border-radius:20px;
+    max-width: 1550px;
+    margin-left:150px;
+}
+
+.division1{
+    padding: 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 1px solid orange;
+    border-radius:20px;
+    max-width: 1550px;
+    margin-left:150px;
+}
+
+.division:hover {
+    box-shadow: 0 0 30px #00ffff, 0 0 50px #ff00ff, inset 0 0 20px rgba(0, 255, 255, 0.3), #ff00ff 0px -2px 6px 0px inset;
+    transform: translateY(-10px) scale(1.05);
+}
+.division p{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:20px;
+}
+
+.division1:hover {
+    box-shadow: 0 0 30px rgb(0, 228, 228), 0 0 50px orange, inset 0 0 20px rgba(0, 255, 255, 0.3), #ff00ff 0px -2px 6px 0px inset;
+    transform: translateY(-10px) scale(1.05);
+}
+.division1 p{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:20px;
+}
+
+.highlight-bold {
+  font-weight: bold; /* Can also use numeric values like 700 */
+}
+
+nav ul{
+    display:flex;
+    gap:40px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+/* Removed duplicate #about rule to preserve the Orbitron styling declared earlier */
+
+.call{
+    width:90px;
+}
+
+.HR{
+    padding:20px;
+    width:500px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 40px;
+    display:flex;
+    align-items:center;
+    gap:50px;
+
+    transition: all 0.4s ease-in-out;
+}
+
+
+.HR:hover {
+    transform: scale(1.05);
+}
+
+.HR{
+    display: flex;
+    justify-content: center; /* centers the cards horizontally */
+    align-items: center;
+    gap: 50px; /* space between cards */
+    flex-wrap: wrap; /* makes them stack on smaller screens */
+    margin-top: 50px;   
+}
+
+.twot {
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.massive{
+    display: flex;
+    justify-content: center; /* centers the cards horizontally */
+    align-items: center;
+    gap: 50px; /* space between cards */
+    flex-wrap: wrap; /* makes them stack on smaller screens */
+    margin-top: 0px;
+}
+
+#Loginbutton{
+    color:white;
+}
+
+#Loginbutton:hover{
+    transform:scale(1.05);
+}
+
+p,
+.Left p,
+.Homesfor p,
+.division p,
+.why-choose p,
+.about-box p,
+.about-more p {
+    font-family: 'Fredoka', 'Courier New', monospace !important;
+}
+
+h2,
+.Headings p{
+    font-family: 'Orbitron', 'Courier New', monospace;
+}
